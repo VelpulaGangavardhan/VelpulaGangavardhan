@@ -1,68 +1,37 @@
-# Hi 👋, I'm Ganga Vardhan
+# Ganga Vardhan Velpula
 
-**Java Developer | Spring Boot | Backend Development | Open Source Contributor**
+**Full-Stack & Backend Developer** · Java · Spring Boot · React · TypeScript · PostgreSQL
 
-I'm a Computer Science Engineering graduate focused on building backend and full-stack applications using Java, Spring Boot, REST APIs, and SQL. I enjoy solving programming problems, learning software engineering practices, and contributing to open-source projects.
+I build user-focused web applications and enjoy turning real workflows into software. My work spans Java/Spring Boot backends, React/TypeScript interfaces, REST APIs, authentication, and relational databases.
 
-- 🔭 Building applications using Java and Spring Boot
-- 🌱 Learning Spring Security, JPA/Hibernate, system design, and software engineering best practices
-- 🤝 Contributing to established open-source Java projects
-- 💻 Solved 500+ coding problems across LeetCode, CodeChef, and HackerRank
-- 🎯 Seeking Software Developer, Java Developer, and SDE opportunities
-- 📍 India
+## Featured work
 
-## 🛠️ Technical Skills
+| Project | What I built | Stack |
+| --- | --- | --- |
+| [CompanyHub](https://github.com/VelpulaGangavardhan/CompanyHub-Preview) · [Live demo](https://companyhub-frontend.onrender.com) | A business registration and company-management platform with authentication, profile and team management, document uploads, and a dashboard. The repository is a project preview; the source is private. | React, TypeScript, Node.js, Express, PostgreSQL, JWT |
+| [Hospital Appointment & Telemedicine System](https://github.com/VelpulaGangavardhan/Final_Year_Project) | A healthcare platform for patient and doctor workflows, appointment scheduling, consultation reports, and telemedicine access. | Java 17, Spring Boot, Spring Data JPA, Hibernate, PostgreSQL |
+| [Student Management System](https://github.com/VelpulaGangavardhan/student-management-system) | A Java application focused on student-management workflows and database-backed CRUD operations. | Java, Spring Boot, Spring Security, JPA/Hibernate, PostgreSQL |
+| [Mental Health Platform](https://github.com/VelpulaGangavardhan/Mental-health-system) | A wellness-screening and progress-tracking platform with user accounts, analytics, data export, and an administrative dashboard. | Python, Flask, SQLAlchemy, Bootstrap, Chart.js |
 
-**Languages:** Java, Python, JavaScript, SQL
+## Open-source contributions
 
-**Backend:** Spring Boot, Spring MVC, Spring Security, REST APIs, JDBC, JPA, Hibernate
+- [graphql-java #4498](https://github.com/graphql-java/graphql-java/pull/4498) — Merged a Guava dependency update addressing a CVE.
+- [Apache Maven Daemon #1807](https://github.com/apache/maven-mvnd/pull/1807) — Merged a fix for Javassist relocation in `mvnd-agent`.
+- [Exercism Java #3171](https://github.com/exercism/java/pull/3171) — Merged an odd-length list-reversal test for the Java track.
 
-**Frontend:** HTML5, CSS3, JavaScript, React
+These contributions strengthened my experience with build tooling, dependency management, automated tests, Git workflows, and code review.
 
-**Databases:** MySQL, PostgreSQL, Oracle SQL
+## Technical toolkit
 
-**Tools:** Git, GitHub, Maven, Postman, Eclipse
+- **Languages:** Java, TypeScript, JavaScript, Python, SQL
+- **Backend:** Spring Boot, Spring MVC, Spring Security, REST APIs, JPA/Hibernate, Flask
+- **Frontend:** React, Vite, HTML, CSS, Tailwind CSS
+- **Data & tools:** PostgreSQL, MySQL, Git, GitHub, Maven, Postman, Docker
 
-**CS Fundamentals:** OOP, Data Structures and Algorithms, Collections, Exception Handling, Multithreading
+## Current focus
 
-## 🚀 Featured Projects
+Deepening my skills in Spring Security, system design, APIs, and full-stack engineering. I am open to software developer and backend/full-stack opportunities.
 
-### 🏥 Hospital Appointment & Telemedicine System
-**Java · Spring Boot · Spring Security · JPA · Hibernate · PostgreSQL**
+## Connect
 
-Developed a backend system for patient and doctor management, appointment scheduling, authentication, and REST API integration.
-
-### 🎓 Smart Student Management System
-**Java · Spring Boot · Spring Security · JPA · Hibernate · PostgreSQL**
-
-Built a student management application with CRUD operations, authentication, and database integration.
-
-### 💻 DSA & Problem Solving
-**Java · Data Structures · Algorithms**
-
-Practiced algorithmic problem-solving and data structures through coding challenges and programming platforms.
-
-## 🌍 Open-Source Contributions
-
-Contributed code to established Java open-source projects through pull requests and collaborative reviews.
-
-- **GraphQL Java:** [Merged PR #4498](https://github.com/graphql-java/graphql-java/pull/4498) — Upgraded Guava from `32.1.2-jre` to `33.7.2-jre` as a security-related dependency update.
-- **Apache Maven Daemon:** [Merged PR #1807](https://github.com/apache/maven-mvnd/pull/1807) — Fixed Javassist relocation in `mvnd-agent`.
-- **Exercism Java:** [PR #3171](https://github.com/exercism/java/pull/3171) — Contributed an additional odd-length list reversal test case. *(Pending review; update this status when it changes.)*
-
-These contributions have helped me learn dependency management, shaded JAR verification, automated testing, Git workflows, and code review practices.
-
-## 📜 Certification
-
-**Java Full Stack Development — JSpiders**
-
-Covered Java, Spring Boot, SQL, and web development.
-
-## 📫 Connect With Me
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/gangavardhan/)
-- 💻 [GitHub](https://github.com/VelpulaGangavardhan)
-
----
-
-⭐ Thanks for visiting my profile! I'm always interested in learning, building useful software, and contributing to open source.
+[LinkedIn](https://www.linkedin.com/in/gangavardhan/) · [GitHub](https://github.com/VelpulaGangavardhan)
